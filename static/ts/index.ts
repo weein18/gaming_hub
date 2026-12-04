@@ -46,3 +46,9 @@ document.addEventListener('DOMContentLoaded', function() {
         observer.observe(section);
     });
 });
+
+const tgBtnFix = document.getElementById("tg-btn");
+tgBtnFix?.addEventListener("click", (e) => {
+    e.preventDefault();
+    alert("Telegram bot is currently not available!");
+});
