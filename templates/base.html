@@ -7,6 +7,7 @@
     <meta name="description" content="Elitehub: The ultimate destination for CS2 match predictions, rankings, and eSports stats. Join now to climb to Global Elite!">
 
     <title>{% block title %}Elite Gaming Hub{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/password.css') }}">
     <link rel="stylesheet" href="{{ url_for('static', filename='css/toast.css') }}">
     <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
     {% block extra_css %}{% endblock %}    
@@ -85,6 +86,8 @@
     <script id="flash-data" type="application/json">{{ msgs|tojson }}</script>
     {% endwith %}
     <script src="{{ url_for('static', filename='js/toast.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/countdown.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/predict.js') }}"></script>
     {% block extra_js %}{% endblock %}
 </body>
 </html>
